@@ -1,0 +1,23 @@
+{
+  "name": "react",
+  "version": "1.0.0",
+  "description": "this is React by Hemakiran",
+  "main": "App.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kiranl143/React.git"
+  },
+  "keywords": [],
+  "author": "Hemakiran",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Kiranl143/React/issues"
+  },
+  "homepage": "https://github.com/Kiranl143/React#readme",
+  "devDependencies": {
+    "parcel": "^2.16.0"
+  }
+}

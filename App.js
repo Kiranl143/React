@@ -1,3 +1,7 @@
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+
+
 /**
  * 
  * <div id="parent">
@@ -12,19 +16,15 @@
  * </div>
  * 
  */
+const Title = ()=>(
+    <h1 className='head'>React By Hemakiran</h1>
+)
 
-const parent = React.createElement("div", {id:"heading"}, 
-    [
-        React.createElement("div", {id:"child1"}, 
-            [React.createElement("h1", {}, "I am an h1 tag"), React.createElement("h2", {}, "I am an h2 tag")]
-        ),
-
-         React.createElement("div", {id:"child1"}, 
-            [React.createElement("h1", {}, "I am an h1 tag"), React.createElement("h2", {}, "I am an h2 tag")]
-        )
-
-    ]
-
-);
+const HeadingComponent = ()=>(
+    <div id="container">
+    <Title />
+    <h1 className="heading">React Functional component</h1>
+    </div>
+)
 const root = ReactDOM.createRoot(document.getElementById("root"));
-root.render(parent);
+root.render(<HeadingComponent />);
